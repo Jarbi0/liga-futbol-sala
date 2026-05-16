@@ -1,0 +1,16 @@
+Equipo: Looky de la liga CopaLige.
+Puntuación: 87.0
+Jugadores del equipo Looky:
+- Mario, 26 años. Nº Dorsal: 1
+- Lucas, 22 años. Nº Dorsal: 31
+- Andres, 24 años. Nº Dorsal: 13
+
+
+Equipo: Miki de la liga CopaLige.
+Puntuación: 60.0
+Jugadores del equipo Miki:
+- Andy, 25 años. Nº Dorsal: 24
+- Juan, 29 años. Nº Dorsal: 22
+- Meme, 24 años. Nº Dorsal: 13
+
+
